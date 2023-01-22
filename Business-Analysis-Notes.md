@@ -280,3 +280,30 @@ If you envision a staged evolution of the product, or if you are following an it
 2.4 Limitations and exclusions
 
 List any product capabilities or characteristics that a stakeholder might expect but that are not planned for inclusion in the product or in a specific release. List items that were cut from scope, so the scope decision is not forgotten. Maybe a user requested that she be able to access the system from her phone while away from her desk, but this was deemed to be out of scope. State that explicitly in this section: “The new system will not provide mobile platform support.”
+
+3. Business context
+
+This section presents profiles of major stakeholder categories, management’s priorities for the project, and a summary of some factors to consider when planning deployment of the solution.
+
+3.1 Stakeholder profiles
+
+Stakeholders are the people, groups, or organizations that are actively involved in a project, are affected by its outcome, or are able to influence its outcome
+* The major value or benefit that the stakeholder will receive from the product. Stakeholder value could be defined in terms of:
+    * Improved productivity.
+    * Reduced rework and waste.
+    * Cost savings.
+    * Streamlined business processes.
+    * Automation of previously manual tasks.
+    * Ability to perform entirely new tasks.
+    * Compliance with pertinent standards or regulations.
+    * Improved usability compared to current products.
+* Their likely attitudes toward the product.
+* Major features and characteristics of interest.
+* Any known constraints that must be accommodated.
+3.2 Project priorities
+
+To enable effective decision making, the stakeholders must agree on the project’s priorities. One way to approach this is to consider the five dimensions of features, quality, schedule, cost, and staff. The project manager’s challenge is to adjust the degrees of freedom to achieve the project’s success drivers within the limits imposed by the constraints
+
+3.3 Deployment considerations
+
+Summarize the information and activities that are needed to ensure an effective deployment of the solution into its operating environment. Describe the access that users will require to use the system, such as whether the users are distributed over multiple time zones or located close to each other. State when the users in various locations need to access the system. If infrastructure changes are needed to support the software’s need for capacity, network access, data storage, or data migration, describe those changes. Record any information that will be needed by people who will be preparing training or modifying business processes in conjunction with deployment of the new solution.
