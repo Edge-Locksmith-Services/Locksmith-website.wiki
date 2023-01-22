@@ -1,0 +1,2 @@
+## Business Requirements Specification (BRS)
+A Business Requirements Specification includes all the requirements requested by a client. This generally consists of the product’s purpose, users, the overall scope of the work, all listed features and functions, usability and performance requirements.
