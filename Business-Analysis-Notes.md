@@ -169,3 +169,36 @@ https://www.bridging-the-gap.com/business-analysis-process/
     * Choosing the most appropriate types of business analysis deliverables, given the project scope, project methodology, and other key aspects of the project context.
     * Defining the specific list of business analysis deliverables that will completely cover the scope of the project and identifying the stakeholders who will be part of the creation and validation of each deliverable.
     * Identifying the timelines for completing the business analysis deliverables. 
+
+## Research/ Information Literacy
+https://sites.google.com/site/profvanselow/success/research
+
+* CRI Skill: Research
+    * Description
+      * Identifying and collecting credible, reliable information from many sources
+    * Aspects
+      * Collect
+        * Think about the information and resources needed to help find a solution before researching.
+        * Collect information from different sources (such as books, articles, and websites).
+        * Keep hypothesis in mind while collecting.
+        * Keep track of where all information comes from.
+    * Identify
+       * When information is needed, know where to find different kinds of information.
+       * Use the Internet to find information and evidence for research (e.g. scholarly articles).
+       * Evaluate 
+       * Separate fact from fiction.
+       * Use the library for research.
+   * Action Steps
+     * Explore library resources with an expert
+     * Learn about academic databases and how to use them
+     * Get help from the school's writing center to learn how to find and collect information
+     * For research assignments, gather information from multiple credible resources that support different views
+## Software Requirements Ch. 4 The Business Analyst
+* The Business Analyst role
+    * The business analyst is the individual who has the primary responsibility to elicit, analyze, document, and validate the needs of the project stakeholders
+    * The BA plays a central role in collecting and disseminating product information, whereas the project manager takes the lead in communicating project information.
+    * Business analyst is a project role, not necessarily a job title. Synonyms for business analyst include requirements analyst, systems analyst, requirements engineer, requirements manager, application analyst, business systems analyst, IT business analyst, and simply analyst.
+    * Don’t assume that any talented developer or knowledgeable user can automatically be an effective business analyst without training, resource materials, and coaching.
+* The business analyst’s tasks
+    * The analyst must first understand the business objectives for the project and then define user, functional, and quality requirements that allow teams to estimate and plan the project and to design, build, and verify the product.
+    * The BA is also a leader and a communicator, turning vague customer notions into clear specifications that guide the software team’s work.
