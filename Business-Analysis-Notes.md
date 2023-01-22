@@ -79,3 +79,5 @@ https://www.sebokwiki.org/wiki/Business_or_Mission_Analysis
 
 ## 29148-2018 8.2.2 BRS example outline
 [29148-2018.pdf](https://github.com/Edge-Locksmith-Services/Locksmith-website/files/10475299/29148-2018.pdf)
+
+![image](https://user-images.githubusercontent.com/77405050/213937759-2749f814-2eb2-478a-b360-4da66c06f57b.png)
