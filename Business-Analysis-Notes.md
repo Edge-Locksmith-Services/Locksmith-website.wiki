@@ -3,8 +3,7 @@ A Business Requirements Specification includes all the requirements requested by
 
 # Reading Notes
 ## SWEBOKwiki Business or Mission Analysis
-    The Starting Point of Engineering
+   *  The Starting Point of Engineering
+* The starting point of engineering any system-of-interest is understanding the socio-economic and technological context in which potential problems or opportunities reside. Then, the enterprise strategic goals and stakeholder needs, expectations, and requirements represent the problem or the opportunity from the viewpoint of business or enterprise decision makers while also taking into account the views of users and customers.
 
-        The starting point of engineering any system-of-interest is understanding the socio-economic and technological context in which potential problems or opportunities reside. Then, the enterprise strategic goals and stakeholder needs, expectations, and requirements represent the problem or the opportunity from the viewpoint of business or enterprise decision makers while also taking into account the views of users and customers.
-
-    Mission Analysis(MA) is part of the larger set of concept definition activities
+*     Mission Analysis(MA) is part of the larger set of concept definition activities
