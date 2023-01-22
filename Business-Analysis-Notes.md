@@ -47,3 +47,35 @@ https://www.sebokwiki.org/wiki/Business_or_Mission_Analysis
             * Identify and plan for the necessary enabling systems or services needed to support business or mission analysis.
 
             * Obtain or acquire access to the enabling systems or services to be used.
+
+    * 6.2.3.3 Define the problem or opportunity
+
+        * This activity consists of the following tasks:
+
+            * Define preliminary operational concepts in life cycle stages.
+
+              * a) The OpsCon outlines operational aspects of the system solution (new or evolved) in the context of the intended operation of the organization. It provides the lower-level operations-oriented concepts that address a part of the organization's ConOps
+              * b) The Acquisition Concept describes the way the system solution will be acquired including aspects such as stakeholder engagement, source of the solution, requirements definition, solicitation and contracting issues, design, production and verification
+              * c) The Deployment Concept describes the way the system solution will be validated, delivered and introduced into operations
+              * d) The Support Concept describes the desired support infrastructure and manpower considerations for supporting the system solution after it is deployed. A support concept addresses operating support, engineering support, maintenance support, supply support and training support.
+              * e) The Retirement Concept describes the way the system will be removed from operation and retired, including the disposal of any hazardous materials used in or resulting from the process
+          * Identify candidate alternative solution classes that span the potential solution spaces
+
+    * 6.2.3.5 Evaluate alternative solution classes
+
+       * This activity consists of the following tasks:
+          
+          * Assess each alternative solution class
+
+          * Select the preferred alternative solution classes
+
+    * 6.2.3.6
+
+       * This activity consists of the following tasks:
+
+          * Maintain traceability of business or mission analysis
+
+          * Provide key[artifacts and] information items that have been selected for baselines.
+
+## 29148-2018 8.2.2 BRS example outline
+[29148-2018.pdf](https://github.com/Edge-Locksmith-Services/Locksmith-website/files/10475299/29148-2018.pdf)
