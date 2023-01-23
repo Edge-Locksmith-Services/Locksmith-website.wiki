@@ -312,4 +312,4 @@ Summarize the information and activities that are needed to ensure an effective 
 
 # My Business Analysis
 
-TO complete the BRS I met with the main stakeholder and found pertinent information which I then transcribed to have access to, I also did online research form different sources to found out what a website designed for a locksmith company would entail and took notes from these sites.    
+To complete the BRS I met with the main stakeholder and found pertinent information which I then transcribed to have access to, I also did online research form different sources to found out what a website designed for a locksmith company would entail and took notes from these sites. One of the sites I used for research was a fellow locksmith company in the area to see how they have their website structured and what it contains.     
