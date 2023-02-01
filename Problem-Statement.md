@@ -5,4 +5,4 @@ The company has noticed a decline in new customers that are scheduling appointme
 * The creation of a company specifc website will lead to a higher amount of business. 
 * The website is usable by all
 * Customers would make use of the website
-* 
+* The website is an effective medium of communcation describing the company and its purpose. 
