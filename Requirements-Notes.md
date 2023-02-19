@@ -120,37 +120,51 @@ The type of this requirement is product because it is a need or constraint on th
 
 The type of this requirement is functional because it has to do with something that the software is to execute.
 
-**Necessary **The requirement defines an essential capability, characteristic, constraint, and/or quality factor. If it is not included in the set of requirements, a deficiency in capability or characteristic will exist, which cannot be fulfilled by implementing other requirements.
+**Necessary** The requirement defines an essential capability, characteristic, constraint, and/or quality factor. If it is not included in the set of requirements, a deficiency in capability or characteristic will exist, which cannot be fulfilled by implementing other requirements.
 
 This requirement is necessary because it is a business rule.
 
-**Appropriate **The specific intent and amount of detail of the requirement is appropriate to the level of the entity to which it refers (level of abstraction).  This includes avoiding unnecessary constraints on the architecture or design to help ensure implementation independence to the extent possible.
+**Appropriate** The specific intent and amount of detail of the requirement is appropriate to the level of the entity to which it refers (level of abstraction).  This includes avoiding unnecessary constraints on the architecture or design to help ensure implementation independence to the extent possible.
 
 This requirement is appropriate because it does not impose constraints on the architecture or design.
 
-**Unambiguous **The requirement is stated in such a way so that it can be interpreted in only one way.
+**Unambiguous** The requirement is stated in such a way so that it can be interpreted in only one way.
 
-This requirement is stated in an unambiguous way because it does not use vague pronouns, superlatives, subjective language, ambiguous terms, Open-ended, non-verifiable terms, comparative phrases, loopholes, terms that imply totality, and Incomplete references.
+This requirement is stated in an unambiguous way because it does not use vague language.
 
-**Complete **The requirement sufficiently describes the necessary capability, characteristic, constraint, or quality factor to meet the entity need without needing other information to understand the requirement.
+**Complete** The requirement sufficiently describes the necessary capability, characteristic, constraint, or quality factor to meet the entity need without needing other information to understand the requirement.
 
 This requirement is complete because nothing more is needed to implement the requirement.
 
-**Singular **The requirement should state a single capability, characteristic, constraint, or quality factor.
+**Singular** The requirement should state a single capability, characteristic, constraint, or quality factor.
 
 This requirement is stated in a singular way because it only has one constraint. 
 
-**Feasible **The requirement can be realized within entity constraints (e.g., cost, schedule, technical, legal, regulatory) with acceptable risk.
+**Feasible** The requirement can be realized within entity constraints (e.g., cost, schedule, technical, legal, regulatory) with acceptable risk.
 
 This requirement is feasible because it can access the customer account for withdrawal.
 
-**Verifiable **The requirement is structured and worded such that its realization can be proven (verified) to the customer’s satisfaction at the level the requirements exists.
+**Verifiable** The requirement is structured and worded such that its realization can be proven (verified) to the customer’s satisfaction at the level the requirements exists.
 
-This requirement is verifiable because it can be verified by demonstrating the COS system.
+This requirement is verifiable because it can be verified by customer use of the withdrawal system.
 
-**Correct **The requirement must be an accurate representation of the entity need from which it was transformed.
+**Correct** The requirement must be an accurate representation of the entity need from which it was transformed.
 
-This requirement is correct because it was transformed from: A customer must be able to make a cash withdrawl from any suitable account linked to the card, in multiples of $20.00
+This requirement is correct because it was transformed from: A customer must be able to make a cash withdrawal from any suitable account linked to the card, in multiples of $20.00
 
-Conforming The individual requirements should conform to an approved standard template and style for writing requirements, when applicable.
-  
+**Conforming** The individual requirements should conform to an approved standard template and style for writing requirements, when applicable.
+ 
+This requirement is conforming because it follows [Condition] [Subject] [Action] [Object] [Constraint of Action] stated in 229148-2018 5.2.4 Figure 1 — Examples of functional requirements syntax.  
+
+## Requirements language criteria
+
+The requirement meets the language criteria because it does not use vague pronouns, superlatives, subjective language, ambiguous terms, Open-ended, non-verifiable terms, comparative phrases, loopholes, terms that imply totality, and Incomplete references.
+
+## Requirements attributes
+
+The requirement has a unique identifier. (Withdraw-1)
+
+The requirement has the Stakeholder Priority.(1)
+The type of this requirement is product because it is a need or constraint on the software to be developed not a constraint on the development of the software.
+
+The type of this requirement is functional because it has to do with something that the software is to execute.
