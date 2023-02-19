@@ -74,3 +74,38 @@ Vague and general terms shall be avoided. They result in requirements that are o
 * terms that imply totality such as ‘all’, ‘always’, ‘never’, and ‘every’
 
 * Incomplete references not specifying the reference with its date and version number; not specifying just the applicable parts of the reference to restrict verification work.
+
+## Requirements attributes
+
+ * Identification: It must be uniquely identified so that it can be subjected to software configuration management over the entire life cycle of the feature and of the software. (If the requirement is related to making a payment on an order for example, the unique identifier could be words, like Order. Pay, or numbers, like 1., or a combination, like Order-1.)
+
+* Version Number: This is to make sure that the correct version of the requirement is being implemented as well as to provide an indication of the volatility of the requirement. A requirement that has a lot of change could indicate a problem or risk to the project.
+
+* Owner: The person or element of the organization that maintains the requirement, who has the right to say something about this requirement, approves changes to the requirement, and reports the status of the requirement.
+
+* Stakeholder Priority: It must have a priority rating to enable tradeoffs in the face of finite resources and a status value to enable project progress to be monitored. 
+
+* Risk: A risk value assigned to each requirement based on risk factors. Requirements that are at risk include requirements that fail to have the set of characteristics that well-formed requirements should have.
+
+* Rationale: The rationale for establishing each requirement should be captured. The rationale provides the reason that the requirement is needed and points to any supporting analysis, trade study, modelling, simulation or other substantive objective evidence.
+
+* Difficulty: The assumed difficulty for each requirement should be noted. This provides additional context in terms of requirements breadth and affordability. It also helps with cost modelling
+
+* Type: Identify and justify whether your requirement is a product requirement or process requirement. Identify and justify if your requirement is a functional requirement or nonfunctional requirement. 
+
+Important examples of the requirements type attribute include:
+
+* Functional/Performance: Functional requirements describe the system or system element functions or tasks to be performed by the system. Performance is an attribute of function. A performance requirement alone is an incomplete requirement
+
+* Interface: Interface requirements are the definition of how the system is required to interact with external systems , or how system elements within the system, including human elements, interact with each other.
+
+* Process Requirements: These are stakeholder, usually acquirer or user, requirements imposed through the contract or statement of work. Process requirements include: compliance with national, state or local laws, including environmental laws, administrative requirements, acquirer/supplier relationship requirements and specific work directives. Process requirements may also be imposed on a program by corporate policy or practice. System or system element implementation process requirements, such as mandating a particular design method, are usually captured in project agreement documentation such as contracts, statements of work and quality plans
+
+* Quality (Non-Functional) Requirements: Include a number of the 'ilities' in requirements to include, for example, transportability, survivability, flexibility, portability, reusability, reliability, maintainability and security.
+
+* Usability/Quality-in-Use Requirements (for user performance and satisfaction) : Provide the basis for the design and evaluation of systems to meet the user needs. Usability/Quality-in-Use requirements are developed in conjunction with, and form part of, the overall requirements specification of a system
+
+* Human Factors Requirements: State required characteristics for the outcomes of interaction with human users (and other stakeholders affected by use) in terms of safety, performance, effectiveness, efficiency, reliability, maintainability, health, well-being and satisfaction
+
+
+    
