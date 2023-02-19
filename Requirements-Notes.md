@@ -35,6 +35,7 @@ Example: “The software shall be developed using a RUP process.”
 * Avoid using terms such as ‘shall be able to’.
 
 ## Characteristics of individual requirements
+[29148-2018.pdf](https://github.com/Edge-Locksmith-Services/Locksmith-website/files/10777505/29148-2018.pdf)
 
 Necessary The requirement defines an essential capability, characteristic, constraint, and/or quality factor. If it is not included in the set of requirements, a deficiency in capability or characteristic will exist, which cannot be fulfilled by implementing other requirements.
 
@@ -54,6 +55,7 @@ Correct The requirement must be an accurate representation of the entity need fr
 Conforming The individual requirements should conform to an approved standard template and style for writing requirements, when applicable.
 
 ## Requirements language criteria
+[29148-2018.pdf](https://github.com/Edge-Locksmith-Services/Locksmith-website/files/10777505/29148-2018.pdf)
 
 Vague and general terms shall be avoided. They result in requirements that are often difficult or even impossible to verify or may allow for multiple interpretations. The following are types of unbounded or ambiguous terms:
 
@@ -76,6 +78,7 @@ Vague and general terms shall be avoided. They result in requirements that are o
 * Incomplete references not specifying the reference with its date and version number; not specifying just the applicable parts of the reference to restrict verification work.
 
 ## Requirements attributes
+[29148-2018.pdf](https://github.com/Edge-Locksmith-Services/Locksmith-website/files/10777505/29148-2018.pdf)
 
  * Identification: It must be uniquely identified so that it can be subjected to software configuration management over the entire life cycle of the feature and of the software. (If the requirement is related to making a payment on an order for example, the unique identifier could be words, like Order. Pay, or numbers, like 1., or a combination, like Order-1.)
 
