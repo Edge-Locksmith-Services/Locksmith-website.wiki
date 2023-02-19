@@ -110,5 +110,9 @@ Important examples of the requirements type attribute include:
 
 * Human Factors Requirements: State required characteristics for the outcomes of interaction with human users (and other stakeholders affected by use) in terms of safety, performance, effectiveness, efficiency, reliability, maintainability, health, well-being and satisfaction
 
+# Sample Requirement Statement
+ 
+(Withdraw-1)If an withdrawal is to occur, when the customer enters amount, the ATM system shall only withdraw in multiples of 20.00. Priority: 1
 
-    
+
+  
