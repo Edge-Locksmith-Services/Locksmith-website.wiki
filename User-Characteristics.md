@@ -15,3 +15,31 @@
 ## User Characteristics
 
 ## Elicitation Plan
+
+Interviews of multiple stakeholders.
+* What problem are you trying to solve?
+* What’s the motivation for solving this problem?
+* What would a highly successful solution do for you?
+* What’s a successful solution worth?
+* Who could influence this project?
+* Who could be influenced by this project?
+* Are there any related projects to this one?
+* Which activities should be included in the scope?
+* Could there be any unintended consequences of the new system?
+* What policies must the product conform to?
+* What goals could this product help you accomplish?
+* What problems do you expect this product to solve?
+* What words would you use to describe the product?
+* What aspect of the product excites you?
+* What aspects are most/least valuable to the users?
+* What qualities (e.g., efficiency, security, reliability, etc.) are critical for the specific parts of the
+product?
+* What events must the product respond to?
+* Can you describe the environment in which the product will be used?
+* Would anyone ever want to ...?
+* Could ... ever occur?
+* What should happen if …?
+* What is most important to you about the product?
+* How would you judge whether the product is a success?
+* How should the product be different from the way things are done now?
+* Is there anything else we should be asking you?
