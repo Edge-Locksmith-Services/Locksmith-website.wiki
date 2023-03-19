@@ -47,3 +47,6 @@ product?
 Prototypes.
 * Create a mockup showcasing more details and a possible version of the website.
 * Create a dynamic prototype showing a clickable version of the website.
+
+Use Case
+* User stories will be gathered from interviews with stakeholders as well as with questionnaires to elicit information that is needed for the software.  
