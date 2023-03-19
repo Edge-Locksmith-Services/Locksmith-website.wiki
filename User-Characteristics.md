@@ -43,3 +43,7 @@ product?
 * How would you judge whether the product is a success?
 * How should the product be different from the way things are done now?
 * Is there anything else we should be asking you?
+
+Prototypes.
+* Create a mockup showcasing more details and a possible version of the website.
+* Create a dynamic prototype showing a clickable version of the website.
