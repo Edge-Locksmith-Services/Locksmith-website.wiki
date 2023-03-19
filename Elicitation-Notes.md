@@ -20,3 +20,34 @@ Typical examples of software stakeholders include (but are not restricted to) th
 * Software engineers: These individuals have a legitimate interest in profiting from developing the software by, for example, reusing components in or from other products. If, in this scenario, a customer of a particular product has specific requirements that compromise the potential for component reuse, the software engineers must carefully weigh their own stake against those of the customer. Specific requirements, particularly constraints, may have major impact on project cost or delivery because they either fit well or poorly with the skill set of the engineers. Important tradeoffs among such requirements should be identified
 
 ## Identifying Stakeholders
+Start by brainstorming who your stakeholders are.
+* Your boss 
+* Shareholders 
+* Government 
+* Senior executives 
+* Alliance partners 
+* Trades associations 
+* Your co-workers 
+* Suppliers 
+* The press 
+* Your team 
+* Lenders 
+* Interest groups 
+* Customers 
+* Analysts
+* The public 
+* Prospective customers 
+* Future recruits 
+* The community 
+* Your family 
+* Key contributors
+* Key advisors
+
+Sources
+
+* Goals- Why the business wants to make the software and what they hope to achieve with the software.
+* Domain Knowledge- The software engineer needs to acquire or have knowledge about the application domain. Provides the background against which all elicited requirements knowledge must be set in order to understand it.
+* Stakeholder- The software engineer needs to identify, represent, and manage the “viewpoints” of many different types of stakeholders.
+* Business rules- Statements that define or constrain some aspect of the structure or the behavior of the business itself.
+* Operational Environment-  The requirements will be derived from the environment that the software will be executed.
+* Organizational Environment- Software should not force unplanned changes on the established business process. 
