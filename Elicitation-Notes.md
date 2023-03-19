@@ -43,7 +43,7 @@ Start by brainstorming who your stakeholders are.
 * Key contributors
 * Key advisors
 
-Sources
+## Sources
 
 * Goals- Why the business wants to make the software and what they hope to achieve with the software.
 * Domain Knowledge- The software engineer needs to acquire or have knowledge about the application domain. Provides the background against which all elicited requirements knowledge must be set in order to understand it.
