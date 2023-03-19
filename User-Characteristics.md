@@ -11,3 +11,7 @@
 ![Untitled Diagram (2)](https://user-images.githubusercontent.com/77405050/226195856-1d908a24-ff07-4fc4-939a-429d6429c5d8.jpg)
 
 
+
+## User Characteristics
+
+## Elicitation Plan
