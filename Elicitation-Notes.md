@@ -1,3 +1,4 @@
+https://github.com/Edge-Locksmith-Services/Locksmith-website/wiki/User-Characteristics
 ## General Techniques
 
 * Interview-  “Traditional” mean of eliciting requirements. One on one meeting. Should have questions prepared to be asked.
